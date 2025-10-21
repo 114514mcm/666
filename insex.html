@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RusherHack开源</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .version-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .version-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(5px);
+        }
+        
+        .version-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .version-info {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .version-number {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .release-date {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        .download-btn {
+            background: linear-gradient(to right, #ff8a00, #da1b60);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(218, 27, 96, 0.4);
+        }
+        
+        .download-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(218, 27, 96, 0.6);
+        }
+        
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+        
+        @media (max-width: 600px) {
+            .version-card {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>RusherHack 开源</h1>
+            <p class="subtitle">Minecraft模组的不同版本下载链接</p>
+        </header>
+        
+        <main class="version-list">
+            <div class="version-card">
+                <div class="version-info">
+                    <div class="version-number">版本 1.21.3</div>
+                    <div class="release-date">最新版本</div>
+                </div>
+                <a href="https://developeross.lanrar.com/file/?AmRTbQ08Dj8ACVNrBjMHawM8UGhUOgMvVmMEM10vUWMBLwE8DzMBJwd3BjZTblY7BzhQCgA2BmBSaAM3Vj9UbQI1UzQNYQ5tAGVTNAZ0B2ADKlBoVDoDMlZjBDZdMVFgATMBcA8iASUHbAZiUzdWZQdoUHoAbgY0UnoDN1Y7VHoCYVM2DWMOYwA0UzMGawcwA2tQNlRqA2BWZARnXWJRZQE5AW4PYwE3B2YGY1NjVmMHZVAwAGgGMlI3AzxWOFRjAixTbg0xDigAcFNwBiEHYwMrUDxUbwM8VmUEMl0wUWYBMQFvD2IBcwclBjlTalYyBztQaABuBjNSYwM0VjpUYQI6UzENZg5pAHhTKwZ0B2ADNVAiVDYDMVZ3BHddcVEnATwBZw9lAWMHYAZgUzNWYAduUGAAbQYiUiADbFZ6VGgCM1M2DWUOdABnUzQGZgcoA2hQYFQ7Ay9WaAQ3XS9RdgFlATkPJQE7Bw4GM1NsVmoHbVB7AHkGcFIsA3VWb1QKAndTZQ1tDmo=" class="download-btn">下载</a>
+            </div>
+            
+            <div class="version-card">
+                <div class="version-info">
+                    <div class="version-number">版本 1.21.4</div>
+                    <div class="release-date">稳定版本</div>
+                </div>
+                <a href="https://developer-oss.lanrar.com/file/?A2VbZQo7U2JUXQU9Cz5XO1ZpATkFa1R4UGZQZFclBDFSfFdqWWUBJwBwAjIDPlE8VmlSCFBmBWMCOAczVD1XbgM0WzwKZlM1VDcFagt5VzBWfwE5BWtUZVBlUGJXOwQ1UmBXJll0ASUAawJmA2dRYlY5UnhQPgU3AioHM1Q5V3kDMVtvCjFTYlQzBTALOlc1Vj4BZgVoVGVQZlAyV20EY1I2VzRZYgFjAGYCMAM0UTVWOFI1UDwFZQJjBzVUaVdhAy1bZgo2U3VUJAUmCyxXM1Z+AW0FPlRrUGNQZlc6BDNSYlc5WTQBcwAiAj0DOlE1VmpSalA+BTACMwcwVDhXYgM7WzsKYVMxVCwFfQt5VzBWYAFzBWdUZlBxUCNXewRyUm9XMVkzAWMAZwJkA2NRZ1Y8UmJQPwUhAnAHaFR4V2sDMls+CmJTKVQzBWILa1d4Vj0BMQVqVHhQblBjVyUEI1I2V29ZcwE7AAkCNwM8UW1WPFJ5UCkFcwJ8B3FUbVcJA3ZbbQpqUzc=" class="download-btn">下载</a>
+            </div>
+            
+            <div class="version-card">
+                <div class="version-info">
+                    <div class="version-number">版本 1.21.1</div>
+                    <div class="release-date">早期版本</div>
+                </div>
+                <a href="https://developer-oss.lanrar.com/file/?VTNQbgg5Dz4GDwI6UWQBbVVqATkDbQomADUGMVwuW2sHKVZrCDQFI1QkBjYBPAZrAzwEXlJkC21QagM3AmtVbFViUDcIZA9sBmICbVEjAWZVfAE5A20KOwA1BjRcMFtqBzVWJwglBSFUPwZiAWUGNQNsBC5SPAs5UHgDNwJvVXtVN1AzCG0PawY2AmRRMAEyVW4BNgNpCjkAMgYwXGRbYgdiVjIIZgVlVDQGYQFhBmMDawQxUmsLbVBnAzECZ1VmVXtQbQg0DykGdgIhUXYBZVV9AW0DOAo1ADMGMFwxW2wHN1Y4CGUFd1R2BjkBOAZiAz8EPFI8Cz5QYQM0Am5VYFVtUDAIZA9uBn4CelEjAWZVYwFzA2EKOAAhBnVccFstBzpWMAhiBWdUMwZgAWEGMANqBDRSPAsvUCIDbAIuVWlVZFA1CGAPdQZhAmVRMQEuVT4BMQNsCiYAPgY1XC5bfAdjVm4IIgU/VF0GMwE+BjoDaQQvUisLfVAuA3UCO1ULVSBQZghoD2s=" class="download-btn">下载</a>
+            </div>
+            
+            <div class="version-card">
+                <div class="version-info">
+                    <div class="version-number">版本 1.20.4</div>
+                    <div class="release-date">稳定版本</div>
+                </div>
+                <a href="https://developer-oss.lanrar.com/file/?AmRWaAs6AzJWX1dvAzYBbQY5Bj5XOQUpUmdSZFIgUWQDLVpnCzcHIVMjAjIEOVM+VGsPVVBmC20BOwE1B25WbwI1VjELZwNiVjRXNQNxAWYGLwY+VzkFNFJnUmBSPlFgAzFaKwsmByNTOAJmBGBTYFQ7DyVQPgs5ASkBNQdqVngCO1Y5C2QDNlYxV2MDZwFlBmkGNFcwBTNSMFJkUjhRMQMwWmgLNQdgUzcCYARkUzdUOQ87UDcLbwE1AWEHOlZlAixWaws3AyVWJld0AyQBZQYuBmpXbAU6UmFSZFI/UWYDM1o0C2YHdVNxAj0EPVM3VGgPN1A+Cz4BMAE2B2tWYwI6VjkLbgNkVi5XLwNxAWYGMAZ0VzUFN1JzUiFSflEnAz5aPAthB2VTNAJkBGRTZVQ8DzpQOwsvAXMBbgcrVmoCM1YzC2MDeVYxVzADYwEuBm0GNlc4BSlSbFJhUiBRdgNnWmILIQc9U1oCNwQ7U29UPg8kUCkLfQF/AXcHPlYIAndWYAtrA2c=" class="download-btn">下载</a>
+            </div>
+            
+            <div class="version-card">
+                <div class="version-info">
+                    <div class="version-number">版本 1.20.1</div>
+                    <div class="release-date">早期版本</div>
+                </div>
+                <a href="https://developer-oss.lanrar.com/file/?VTMGOA4/AjMEDVRsBTAAbAY5Bz9UOgYqATRSZAJwBDEBLwE8AT0EIgFxV2cBPFI/VGsBW15oVzFQalRgAmtaY1ViBmEOYgJjBGZUNgV3AGcGLwc/VDoGNwE0UmACbgQ1ATMBcAEsBCABalczAWVSYVQ7ASteMFdlUHhUYAJvWnRVbAZpDmECNwRjVGAFYQBkBmkHNVQzBjABY1JkAmgEZAEyATMBPwRjAWVXNQFhUjZUOQE1XjlXM1BkVDQCP1ppVXsGOw4yAiQEdFR3BSIAZAYuB2tUbwY5ATJSZAJvBDMBMQFvAWwEdgEjV2gBOFI2VGgBOV4wV2JQYVRjAm5ab1VtBmkOZAJmBHxULAV3AGcGMAd1VDYGNAEgUiECLgRyATwBZwFrBGYBZlcxAWFSZFQ8ATReNVdzUCJUOwIuWmZVZAZjDmYCeARjVDMFZQAvBm0HN1Q7BioBP1JhAnAEIwFlATkBKwQ+AQhXYgE+Um5UPgEqXidXIVAuVCICO1oEVSAGMA5uAmY=" class="download-btn">下载</a>
+            </div>
+            
+            <div class="version-card">
+                <div class="version-info">
+                    <div class="version-number">版本 1.12.2</div>
+                    <div class="release-date">经典版本</div>
+                </div>
+                <a href="https://developer-oss.lanrar.com/file/?BWNaZFprDj8IAQE5U2YBbQM8BT0CbAQoBTNSZgFzBDdVsVe4CNgFtlORBPpRZwZmU3sEaAcsVDkCawdkUCEBYQV1WmRaKQ4wCD8BJVMhAWYDMAVsAjgEWQVrUjABYAQ3VWBXOAhiBWFTNARjUTwGMFMvBGcHK1RrAjMHMVA4ATMFPVo1Wj8OfAguASdTOgEyA2kFMgJoBCkFM1JkAXIEN1VkVy8IYgUwUzIEYlFnBmRTawQ2B2tUMgI8BzJQPQEyBTZaaFo3Dj8IZgE0U2UBYgM9BWQCaQRiBTRSbAFpBGFVMVcwCHsFO1NkBCBRIwZyU3oEZAcqVD8CYQc8UDgBMAU0WjtaNw5jCG4BcVNzAWkDNAVlAjsEOwUzUmMBawQ0VWVXNAhtBWlTNARgUSsGKVMvBGcHNFQhAjgHMVAqAXUFdVp6WjoOawhpAWFTNgEwA20FNgJkBD4FM1JyASgEbFUlVz0IZAVjUzAEfFE0BjZTPQQvB2lUYwI1By9QNQE1BStaK1pjDjUIKQE5U1gBYwMyBT0CbQQoBSRSIAEkBHVVMFdfCCAFMFM4BGI=" class="download-btn">下载</a>
+            </div>
+        </main>
+        
+        <footer>
+            <p>RusherHack &copy; 2023 - 开源Minecraft模组</p>
+        </footer>
+    </div>
+</body>
+</html>
